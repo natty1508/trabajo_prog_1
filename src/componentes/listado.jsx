@@ -9,7 +9,8 @@ export default function Listado({personas}) {
             <div className="Listado">
             {personas.map((persona, index) =>
 
-            <Tarjeta
+            <Tarjeta 
+                key={index}
                 documento={persona.documento}
                 apellidos={persona.apellidos}
                 nombres={persona.nombres}

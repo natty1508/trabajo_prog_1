@@ -1,4 +1,5 @@
 import Listado from "./componentes/Listado"
+import Formulario from "./componentes/formulario"
 import "./App.css"
 
 const personas = [
@@ -14,10 +15,12 @@ export default function App() {
   return (
     <div className="App">
       <h1>Componente APP</h1>
-      
+      <div className="Contenedor">
+      <Formulario />
       <Listado
         personas={personas}
       />
+      </div>
     </div>
   )
 }
